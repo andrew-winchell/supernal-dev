@@ -43,7 +43,7 @@ require([
 
     const info = new OAuthInfo({
         appId: "VciB4pGjVFKkH1Og",
-        portalUrl: "https://cobecconsulting.maps.arcgis.com",
+        portalUrl: "https://cobec.maps.arcgis.com",
         authNamespace: "portal_oauth_inline",
         flowType: "auto",
         popup: false
